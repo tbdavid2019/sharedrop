@@ -106,8 +106,9 @@
     ]
   },
   "resolutions": {
-    "minimatch": "11.0.1",
+    "minimatch": "11.0.10",
     "tmp": "0.2.7",
-    "rollup": "2.80.0"
+    "rollup": "2.80.0",
+    "terser": "5.51.3"
   }
 }
